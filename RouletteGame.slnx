@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RouletteGame/RouletteGame.vcxproj" Id="552d872f-30f6-40cc-9709-d724d31c12ed" />
+</Solution>
